@@ -7,10 +7,10 @@
     "integrations/*"
   ],
   "scripts": {
-    "build": "npm run build:subpackages",
-    "build:subpackages": "npm run build:core && npm run build:integrations",
-    "build:core": "cd core && npm run build",
-    "build:integrations": "npm run -C integrations/openai build && npm run -C integrations/anthropic build && npm run -C integrations/gemini build && npm run -C integrations/opencode build && npm run -C integrations/vercel build && npm run -C integrations/codex build && npm run -C integrations/qwen-code build && npm run -C integrations/claude-code build && npm run -C integrations/openclaw build",
+    "build": "node init && npm run build:subpackages",
+    "build:subpackages": "node init && npm run build:core && npm run build:integrations",
+    "build:core": "node init && cd core && npm run build",
+    "build:integrations": "node init && npm run -C integrations/openai build && npm run -C integrations/anthropic build && npm run -C integrations/gemini build && npm run -C integrations/opencode build && npm run -C integrations/vercel build && npm run -C integrations/codex build && npm run -C integrations/qwen-code build && npm run -C integrations/claude-code build && npm run -C integrations/openclaw build",
     "test": "npm run test:core && npm run test:integrations",
     "test:core": "cd core && npm run test",
     "test:integrations": "npm run test:openai && npm run test:anthropic && npm run test:gemini && npm run test:opencode && npm run test:vercel && npm run test:codex && npm run test:qwen-code && npm run test:claude-code && npm run test:openclaw",
