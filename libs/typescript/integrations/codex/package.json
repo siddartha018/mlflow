@@ -37,8 +37,8 @@
     "mlflow-codex": "./bundle/cli.js"
   },
   "scripts": {
-    "build": "tsc && npm run build:bundle",
-    "build:bundle": "node esbuild.config.mjs",
+    "build": "node init && tsc && npm run build:bundle",
+    "build:bundle": "node init && node esbuild.config.mjs",
     "prepublishOnly": "npm run build",
     "test": "jest --config jest.config.cjs",
     "lint": "eslint src --ext .ts",

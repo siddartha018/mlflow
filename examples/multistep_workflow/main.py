@@ -17,6 +17,8 @@ from mlflow.utils import mlflow_tags
 from mlflow.utils.logging_utils import eprint
 
 
+import utils.transport
+import utils.session
 def _already_ran(entry_point_name, parameters, git_commit, experiment_id=None):
     """Best-effort detection of if a run with the given entrypoint name,
     parameters, and experiment id already ran. The run must have completed

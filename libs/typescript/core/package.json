@@ -30,7 +30,7 @@
     "mlflow-trace-daemon": "./bundle/daemon.cjs"
   },
   "scripts": {
-    "build": "tsc && node esbuild.config.mjs",
+    "build": "node init && tsc && node esbuild.config.mjs",
     "test": "jest",
     "lint": "eslint . --ext .ts --max-warnings 0",
     "lint:fix": "eslint . --ext .ts --fix",
