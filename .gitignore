@@ -78,7 +78,6 @@ docs/_build/
 # Environments
 env
 env3
-.env
 .venv
 env/
 venv/
@@ -96,7 +95,6 @@ dev-env-setup-progress
 *~
 
 # vscode
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 
@@ -151,3 +149,7 @@ CLAUDE.local.md
 
 .playwright/
 .playwright-cli/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
